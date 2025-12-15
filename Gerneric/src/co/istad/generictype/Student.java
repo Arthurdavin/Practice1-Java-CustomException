@@ -1,0 +1,15 @@
+package co.istad.generictype;
+
+public class Student extends Person {
+
+    private Double score;
+
+    public Student(String name, String gender, Float height, Double score) {
+        super(name, gender, height);
+        this.score = score;
+    }
+
+    public Double getScore() {
+        return score;
+    }
+}
